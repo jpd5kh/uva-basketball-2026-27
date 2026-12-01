@@ -13,6 +13,7 @@ execute:
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+import seaborn as sns
 
 df = pd.read_csv("full_court_pickup.csv")
 df.head()
@@ -23,4 +24,10 @@ df.head()
 ```{python}
 df.info()
 df.describe()
+```
+## Analysis
+
+```{python}
+sns.histplot(data=df, x='Time (s)', bins=5, kde=True)
+plt.show()
 ```
