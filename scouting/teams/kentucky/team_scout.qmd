@@ -1,0 +1,329 @@
+---
+title: "Kentucky Wildcats Scouting Report"
+format:
+  dashboard:
+    theme: cosmo
+    orientation: rows
+    scrolling: true
+    expandable: false
+    embed-resources: true
+---
+
+<style>
+:root {--uk-maroon:#0033a0;--uk-deep:#00245c;--uk-pale:#edf3ff;--uk-border:#d5deed;--uk-ink:#24242a;}
+body {background:#f3f6fb;color:var(--uk-ink);}
+.navbar {background:var(--uk-maroon)!important;border-bottom:3px solid #a8bce4;}
+.navbar .navbar-title,.navbar .nav-link {color:white!important;}
+.navbar .nav-link.active {font-weight:800;text-decoration:underline;}
+.dashboard-page {max-width:1450px;margin:auto;}
+.card {border:1px solid var(--uk-border);border-radius:12px;box-shadow:0 3px 12px #00245c0c;}
+.card-header {background:var(--uk-maroon);color:white;font-weight:700;font-size:1.1rem;}
+.scout-panel {padding:clamp(12px,2vw,25px);font-size:1rem;line-height:1.65;color:var(--uk-ink);width:100%;min-width:0;}
+.scout-panel p {margin:0 0 .65rem;font-size:1rem;line-height:1.65;}
+.scout-panel li {margin-bottom:.55rem;font-size:1rem;line-height:1.5;}
+.scout-panel ul {padding-left:1.25rem;margin:0;}
+.player-head {display:flex;align-items:center;gap:14px;margin-bottom:18px;border-bottom:1px solid var(--uk-border);padding-bottom:14px;}
+.jersey {display:flex;align-items:center;justify-content:center;flex:0 0 62px;height:54px;border-radius:10px;background:var(--uk-maroon);color:white;font-size:1.35rem;font-weight:800;}
+.player-name {font-size:1.55rem;font-weight:800;color:var(--uk-deep);line-height:1.25;}
+.player-body {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px;align-items:start;}
+.scout-label {font-size:.9rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--uk-maroon);margin:0 0 .6rem;}
+.stats-panel {padding:15px 18px;background:#f6f9ff;border:1px solid var(--uk-border);border-radius:9px;}
+.recommendations {margin-top:18px;padding:14px 16px;background:#f6f9ff;border-left:4px solid var(--uk-maroon);border-radius:6px;}
+.film {margin-top:18px;border-top:1px solid var(--uk-border);padding-top:14px;}
+.clip-grid {display:flex;flex-wrap:wrap;gap:8px;}
+.clip-button {display:inline-block;padding:7px 12px;border:1px solid #bdcce5;border-radius:7px;background:#fff;color:var(--uk-maroon)!important;text-decoration:none;font-size:.92rem;font-weight:650;}
+.clip-button:hover {background:var(--uk-pale);text-decoration:underline;}
+.concept-title {font-size:1.35rem;font-weight:800;color:var(--uk-deep);line-height:1.35;margin-bottom:15px;}
+.concept-summary {background:var(--uk-pale);border-left:4px solid var(--uk-maroon);padding:13px 16px;margin-bottom:18px;border-radius:5px;}
+.hero {display:flex;gap:20px;align-items:center;background:var(--uk-maroon);color:white;border-radius:9px;padding:24px;}
+.hero img {width:100px;height:100px;object-fit:contain;background:white;border-radius:9px;padding:8px;}
+.hero-name {font-weight:800;font-size:1.8rem;line-height:1.2;}
+.hero-sub {font-size:1rem;margin-top:6px;}
+@media(max-width:850px){.player-body{grid-template-columns:1fr;gap:12px;}.hero-name{font-size:1.4rem;}.hero img{width:70px;height:70px;}}
+.card-body {min-width:0;}
+.clip-button:focus-visible {outline:3px solid #4978cf;outline-offset:2px;}
+@media(max-width:550px){.hero{flex-wrap:wrap;padding:16px}.player-name{font-size:1.3rem;}.jersey{flex-basis:50px;}}
+</style>
+
+
+
+
+# Overview
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="hero"><img src="images/kentucky_logo.jpeg" alt="Kentucky logo" onerror="this.onerror=null;this.style.display='none'"><div><div class="hero-name">Kentucky Wildcats</div><div class="hero-sub">Opponent scout · Personnel, team concepts and action library</div></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-summary"><div class="scout-label">Team overview</div><p>Kentucky uses versatile size and spread spacing to create double-gap drives, favorable ball screen angles and low-post mismatches. Shallow and slice cuts off reversals keep the ball moving, with boomerang passes and drive + kick creating second-side advantages. #13 Strack and #2 O’Neal are physical post threats who can also stretch the floor; #7 Sivka is a priority shooter and #8 Boone can score off movement and ball screens. Defensively, they shadow the ball 94 feet, deny and switch away screens, mix over-drop with matchup-dependent switches and show + recover, and trail staggers into drop with peel switches when needed.</p></div><div class="scout-label">Offensive identity</div><ul><li>Work out of spread action and boomerang offense to attack matchups and work drive + kick.</li><li>Use slice cuts after ball reversals to open driving lanes behind cutters and attack the rim</li><li>Flexible out of spread action and 4-out 1-in to find low post isos for their bigs</li></ul><div style="margin-top:20px"><div class="scout-label">Defensive identity</div><ul><li>Switch away screens and pindowns and top lock with screener’s defender</li><li>Shadow primary ballhandler in backcourt and mix coverages against ball screens</li><li>Play drop coverage when cutters curl staggers and switch when necessary</li></ul></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Three keys to the game</div><div class="concept-summary"><div class="scout-label">1 — Take away double gaps without losing shooters</div><p>Communicate on shallow and slice cuts, contain the ball before it gets downhill, and choose help based on personnel. Find Sivka and Boone early and stay attached to their relocations.</p></div><div class="concept-summary"><div class="scout-label">2 — Win the matchup before the post catch</div><p>Be physical early with Strack and O’Neal, push catches out of the paint and take away middle positioning. Defend with high hands and stay aware of split action and perimeter drifts.</p></div><div class="concept-summary"><div class="scout-label">3 — Initiate early and punish denial</div><p>Advance quickly against 94-foot pressure. Use slips and back cuts against top-locks, pop against drop and change screening angles to attack their coverage before it is set.</p></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Matchup plan and adjustments</div><div class="recommendations"><div class="scout-label">Defensive matchup plan</div><ul><li>Prioritize #7 in transition and off ball; do not abandon #8 on drifts. Gap #30 more aggressively when appropriate, keeping sight of cutters.</li><li>Take away right-hand attacks from #2 and force #13 to catch further from the rim. Stay physical without committing unnecessary help off shooters.</li><li>Against double-big PnR, communicate matchups and keep the roll and pop covered.</li></ul></div><div class="recommendations"><div class="scout-label">Offensive matchup plan</div><ul><li>Push pace and initiate quickly against full-court pressure. Use the middle outlet if the sideline is denied.</li><li>Slip away screens when they top-lock, then attack the mismatch with spacing and quick decisions.</li><li>Use Bre and Cat as pop threats against drop; vary stagger angles with twirl action or a seal from the second screener.</li></ul></div><div class="recommendations"><div class="scout-label">Potential in-game adjustments</div><ul><li>If double-gap drives are breaking containment, tighten the gap from a lower-priority shooter and rotate early without losing Sivka or Boone.</li><li>If Strack or O’Neal consistently get deep catches, increase early contact and consider a selective dig from a nonshooter.</li><li>If the drop is taking away curls, use twirl or second-side action to move the big; against show + recover, read the short roll and weakside outlets.</li></ul></div>
+</div>
+```
+
+:::
+
+
+# Personnel
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="player-head"><div class="jersey">#13</div><div class="player-name">Clara Strack</div></div><div class="player-body"><div><div class="scout-label">Film observations</div><p>best player, stretch 5 who can score at all three levels, loves low post fadeaway off block (1, 10), great roller and very physical at the basket (7), prefers working toward the middle as well and will try to fight around defender to opposite block (14), also big pick + pop threat from middle of the floor (17), will curl to short corner off elbow stagger BLOB for midrange jumper (21), face up + midrange jumper off high post catch (30)</p></div><div class="stats-panel"><div class="scout-label">Numbers</div><ul><li>1.000 PPP on post-ups (54 post-ups through 12 games)</li><li>1.000 PPP as PnR roll man</li><li>24 FG attempts as PnR roll man (12 3PA - shooting 25%)</li><li>Shooting 41% from midrange</li></ul></div></div><div class="recommendations"><div class="scout-label">How I’d guard her</div><ul><li>Make contact early and push her low-post catches away from the paint; keep her from crossing the defender’s face to the middle.</li><li>Stay connected to her roll and contest the fadeaway with high hands. Recover to the pop under control without giving up a straight-line drive.</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 7 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/clara_strack/video/elbow_stagger_blob.mp4" target="_blank" rel="noopener">▶ Elbow Stagger BLOB</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/clara_strack/video/hard_roll.mp4" target="_blank" rel="noopener">▶ Hard Roll</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/clara_strack/video/high_post_jumper.mp4" target="_blank" rel="noopener">▶ High Post Jumper</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/clara_strack/video/middle_post_move.mp4" target="_blank" rel="noopener">▶ Middle Post Move</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/clara_strack/video/pick_and_pop.mp4" target="_blank" rel="noopener">▶ Pick And Pop</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/clara_strack/video/post_fadeaway.mp4" target="_blank" rel="noopener">▶ Post Fadeaway</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/clara_strack/video/post_fadeaway_2.mp4" target="_blank" rel="noopener">▶ Post Fadeaway 2</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="player-head"><div class="jersey">#2</div><div class="player-name">Me’Arah O’Neal</div></div><div class="player-body"><div><div class="scout-label">Film observations</div><p>big threat from 3, not the best shooter but not afraid to put up shots as trailer (1), also loves to fadeaway off low block - need to be physical and contest heavily (2, 17), stretch 4 with great size similar to Strack - more versatile attacking from perimeter, used to attack as trailer off top pitch (8), prefers to attack right from perimeter and on post moves (16), loves Barkley action in transition (26)</p></div><div class="stats-panel"><div class="scout-label">Numbers</div><ul><li>47 3PA, shooting 34%</li><li>13 3PA in transition, only shooting 23.1%</li><li>1.138 PPP on 29 post-ups</li><li>Shooting 62.2% at the rim vs. 61.1% in midrange</li></ul></div></div><div class="recommendations"><div class="scout-label">How I’d guard her</div><ul><li>Find her early as a trailer; close out under control and take away the right-hand attack.</li><li>Be physical before the post catch, stay on balance against the fadeaway and contest her midrange looks rather than treating them as a concession.</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 6 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/mearah_oneal/video/barkley_action.mp4" target="_blank" rel="noopener">▶ Barkley Action</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/mearah_oneal/video/low_post_fade.mp4" target="_blank" rel="noopener">▶ Low Post Fade</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/mearah_oneal/video/low_post_fade_2.mp4" target="_blank" rel="noopener">▶ Low Post Fade 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/mearah_oneal/video/right_attack.mp4" target="_blank" rel="noopener">▶ Right Attack</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/mearah_oneal/video/top_pitch.mp4" target="_blank" rel="noopener">▶ Top Pitch</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/mearah_oneal/video/trailer_three.mp4" target="_blank" rel="noopener">▶ Trailer Three</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="player-head"><div class="jersey">#7</div><div class="player-name">Ajsa Sivka</div></div><div class="player-body"><div><div class="scout-label">Film observations</div><p>another stretch big, best shooter in the country (2) - do not leave her open in any situation, threat as trailer if defense neglects to matchup (4), aggressive driver in spread action (6), used in ball screens with Strack to create matchup advantages (10), able to attack both ways but doesn’t change direction often (15) - will force up shots and be physical on drives, used primarily as shallow cutter into empty corner PnR or spreading corners in double gap (23)</p></div><div class="stats-panel"><div class="scout-label">Numbers</div><ul><li>55 3PA, shooting. 56.4%</li><li>57.5% on catch and shoot 3s</li><li>61.5% on transition 3s</li><li>1.8 PPP on 10 drives right, 1.429 PPP on 7 drives left</li><li>0.667 PPP on 30 possessions as PnR ballhandler</li><li>Only shoots 54% at the rim</li></ul></div></div><div class="recommendations"><div class="scout-label">How I’d guard her</div><ul><li>Locate her immediately in transition, stay attached on lifts and shallow cuts, and do not use her defender as the primary help.</li><li>Run her off the line without opening a direct driving lane; make her change direction and play through a set defense. Her drive samples are small and efficient.</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 5 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/ajsa_sivka/video/empty_corner_strack.mp4" target="_blank" rel="noopener">▶ Empty Corner Strack</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/ajsa_sivka/video/shooter.mp4" target="_blank" rel="noopener">▶ Shooter</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/ajsa_sivka/video/spread_attack.mp4" target="_blank" rel="noopener">▶ Spread Attack</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/ajsa_sivka/video/spread_attack_2.mp4" target="_blank" rel="noopener">▶ Spread Attack 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/ajsa_sivka/video/trailer.mp4" target="_blank" rel="noopener">▶ Trailer</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="player-head"><div class="jersey">#21</div><div class="player-name">Savvy Swords</div></div><div class="player-body"><div><div class="scout-label">Film observations</div><p>another stretch big who primarily operates on the perimeter, can score at all 3 levels but not the biggest 3 point threat on the team (7), great cutter especially from the wing to balance the floor - will use her size for catches over the top in advantageous matchups (11), loves to spin with back to the basket (13, 19), watch for quick slips with big at the level - smart screener and roller (16), primarily works out of corners similar to Boone with exchanges + slice cuts (24)</p></div><div class="stats-panel"><div class="scout-label">Numbers</div><ul><li>1.429 PPP on 21 catches off cuts</li><li>0.857 PPP on 14 post-ups</li><li>0.875 PPP on 16 possessions as PnR roll man</li><li>Shooting 37.5% on spot-up 3s</li><li>47.6% FG% at the rim</li></ul></div></div><div class="recommendations"><div class="scout-label">How I’d guard her</div><ul><li>Maintain vision of the ball and cutter; take away face cuts, quick slips and over-the-top catches after switches.</li><li>Meet her spin with chest and high hands; close out on spot-ups without losing your ability to contain.</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 6 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/savvy_swords/video/low_post_spin.mp4" target="_blank" rel="noopener">▶ Low Post Spin</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/savvy_swords/video/low_post_spin_2.mp4" target="_blank" rel="noopener">▶ Low Post Spin 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/savvy_swords/video/perimeter_movement.mp4" target="_blank" rel="noopener">▶ Perimeter Movement</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/savvy_swords/video/screen_slip.mp4" target="_blank" rel="noopener">▶ Screen Slip</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/savvy_swords/video/wing_cutter.mp4" target="_blank" rel="noopener">▶ Wing Cutter</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/savvy_swords/video/wing_cutter_2.mp4" target="_blank" rel="noopener">▶ Wing Cutter 2</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="player-head"><div class="jersey">#8</div><div class="player-name">Asia Boone</div></div><div class="player-body"><div><div class="scout-label">Film observations</div><p>versatile wing who loves to put up 3s especially early in the shot clock (5, 7), used as shooter in get stagger BLOB (8), loves to find pullup around FT line off PnR (12), great mover/cutter on perimeter - drift at clip 16 off punch action, will look to pop off ghosts/shallow cuts within spread movement (19), primarily works out of the corner and located on strongside of punch action to prevent double team (22)</p></div><div class="stats-panel"><div class="scout-label">Numbers</div><ul><li>35.1% from 3 on 77 attempts</li><li>38.9% from 3 on 18 transition attempts</li><li>0.962 PPP on catch and shoot jumpers</li><li>1.286 PPP on 7 possessions coming off screen</li><li>72.7% on 11 mid-range jumpers off the dribble</li><li>1.462 PPP as PnR ballhandler</li></ul></div></div><div class="recommendations"><div class="scout-label">How I’d guard her</div><ul><li>Find her early and stay attached to corner drifts and movement shooting; avoid helping off her on punch action.</li><li>Fight over ball screens and bring the big closer to the level if she is finding clean FT-line pullups; avoid overreacting to the small midrange sample.</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 7 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/asia_boone/video/corner_drift.mp4" target="_blank" rel="noopener">▶ Corner Drift</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/asia_boone/video/early_threes.mp4" target="_blank" rel="noopener">▶ Early Threes</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/asia_boone/video/ft_line_pullup.mp4" target="_blank" rel="noopener">▶ FT Line Pullup</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/asia_boone/video/get_stagger_blob.mp4" target="_blank" rel="noopener">▶ Get Stagger BLOB</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/asia_boone/video/punch_drift.mp4" target="_blank" rel="noopener">▶ Punch Drift</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/asia_boone/video/punch_drift_2.mp4" target="_blank" rel="noopener">▶ Punch Drift 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/asia_boone/video/spread_pop.mp4" target="_blank" rel="noopener">▶ Spread Pop</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="player-head"><div class="jersey">#20</div><div class="player-name">Diana Collins</div></div><div class="player-body"><div><div class="scout-label">Film observations</div><p>agile scoring guard off the bench, quick first step who will put up 3s but mostly impacts the game getting downhill (2, 15), floor spreader on strongside - not afraid to put up 3s like rest of the team (11), needs to be stopped in transition, great change of speed and direction in open floor (14), used as one of the primary ballhandlers of the bench - pass + shallow cut to corner into lifts/relocations (19)</p></div><div class="stats-panel"><div class="scout-label">Numbers</div><ul><li>35% from 3 on 40 attempts</li><li>Shooting 77% at the rim (20/26)</li><li>1.478 PPP in transition (23 possessions)</li><li>0.600 PPP as PnR ballhandler on 10 possessions</li></ul></div></div><div class="recommendations"><div class="scout-label">How I’d guard her</div><ul><li>Stop her before she gets downhill in transition; close out with balance and protect the rim.</li><li>Make her operate in the halfcourt against a set gap and read ball screen coverage rather than allowing early paint touches.</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 5 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/diana_collins/video/shallow_cut_corner.mp4" target="_blank" rel="noopener">▶ Shallow Cut Corner</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/diana_collins/video/spread_attack.mp4" target="_blank" rel="noopener">▶ Spread Attack</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/diana_collins/video/spread_attack_2.mp4" target="_blank" rel="noopener">▶ Spread Attack 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/diana_collins/video/strongside_spread.mp4" target="_blank" rel="noopener">▶ Strongside Spread</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/diana_collins/video/transition_threat.mp4" target="_blank" rel="noopener">▶ Transition Threat</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="player-head"><div class="jersey">#30</div><div class="player-name">Maddyn Greenway</div></div><div class="player-body"><div><div class="scout-label">Film observations</div><p>primary ballhandler off the bench, aggressive with the ball and smart decision maker off ball screens (4, 11), a little out of control when getting downhill, but great footwork in the paint and on pull ups (8), threat from wing off closeouts and will take her space if given (18), another threat in transition with great speed and aggressive attack (23)</p></div><div class="stats-panel"><div class="scout-label">Numbers</div><ul><li>0.471 PPP as PnR ballhandler on 17 possessions</li><li>17.6% TO% as PnR ballhandler</li><li>1.048 PPP in transition</li><li>64.3% at the rim; 0% from everywhere else</li><li>0/16 on 3s this season</li></ul></div></div><div class="recommendations"><div class="scout-label">How I’d guard her</div><ul><li>Gap her and consider going under ball screens when spacing allows; protect the paint rather than conceding a straight-line drive.</li><li>Stop her early in transition and make her finish over length or pass out of traffic.</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 5 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/maddyn_greenway/video/closeout_attack.mp4" target="_blank" rel="noopener">▶ Closeout Attack</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/maddyn_greenway/video/downhill.mp4" target="_blank" rel="noopener">▶ Downhill</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/maddyn_greenway/video/downhill_2.mp4" target="_blank" rel="noopener">▶ Downhill 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/maddyn_greenway/video/force_attack.mp4" target="_blank" rel="noopener">▶ Force Attack</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/maddyn_greenway/video/transition_threat.mp4" target="_blank" rel="noopener">▶ Transition Threat</a></div></div>
+</div>
+```
+
+:::
+
+
+# Offense
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Offense 1 - Shallow cuts, wedge cuts, corner sprints to initiate offense + find advantegous driving lanes/PnR angles</div><div class="concept-summary"><div class="scout-label">What they do</div><p>Work out of spread action and boomerang offense to attack matchups and work drive + kick.</p></div><div class="scout-label">How they do it</div><ul><li>Offense initiaties with a ball reversal and shallow cut (passer cuts from top to corner)</li><li>Attack driving lanes and try to find favorable PnR angles (often empty corner)</li><li>Fluid offense with some initial spacing entries that mostly focuses on decision making, aggressive attacks, and drive and kick from paint touches</li></ul><div class="recommendations"><div class="scout-label">How I’d defend it</div><ul><li>Run them off the line and force tough passes out of the paint</li><li>Focus on each player and take away their highest volume scoring area</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 16 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/1.mp4" target="_blank" rel="noopener">▶ Clip 1</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/2.mp4" target="_blank" rel="noopener">▶ Clip 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/3.mp4" target="_blank" rel="noopener">▶ Clip 3</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/4.mp4" target="_blank" rel="noopener">▶ Clip 4</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/5.mp4" target="_blank" rel="noopener">▶ Clip 5</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/6.mp4" target="_blank" rel="noopener">▶ Clip 6</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/7.mp4" target="_blank" rel="noopener">▶ Clip 7</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/8.mp4" target="_blank" rel="noopener">▶ Clip 8</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/9.mp4" target="_blank" rel="noopener">▶ Clip 9</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/10.mp4" target="_blank" rel="noopener">▶ Clip 10</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/11.mp4" target="_blank" rel="noopener">▶ Clip 11</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/12.mp4" target="_blank" rel="noopener">▶ Clip 12</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/13.mp4" target="_blank" rel="noopener">▶ Clip 13</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/14.mp4" target="_blank" rel="noopener">▶ Clip 14</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/15.mp4" target="_blank" rel="noopener">▶ Clip 15</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_1/video/16.mp4" target="_blank" rel="noopener">▶ Clip 16</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Offense 2 - Spread spacing with slice cuts to create double gap driving lanes</div><div class="concept-summary"><div class="scout-label">What they do</div><p>Use slice cuts after ball reversals to open driving lanes behind cutters and attack the rim</p></div><div class="scout-label">How they do it</div><ul><li>Similar to shallow cuts, they send players through to the corner with lifts to find attacks off movement</li><li>Put shooters in the corners off the double gap lanes to force help into the paint</li></ul><div class="recommendations"><div class="scout-label">How I’d defend it</div><ul><li>Don’t allow easy face cuts; use closed stance to block easy movement</li><li>Overplay strongside hand and force a turn to the other side where there is more advantageous help</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 11 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/1.mp4" target="_blank" rel="noopener">▶ Clip 1</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/2.mp4" target="_blank" rel="noopener">▶ Clip 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/3.mp4" target="_blank" rel="noopener">▶ Clip 3</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/4.mp4" target="_blank" rel="noopener">▶ Clip 4</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/5.mp4" target="_blank" rel="noopener">▶ Clip 5</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/6.mp4" target="_blank" rel="noopener">▶ Clip 6</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/7.mp4" target="_blank" rel="noopener">▶ Clip 7</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/8.mp4" target="_blank" rel="noopener">▶ Clip 8</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/9.mp4" target="_blank" rel="noopener">▶ Clip 9</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/10.mp4" target="_blank" rel="noopener">▶ Clip 10</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_2/video/11.mp4" target="_blank" rel="noopener">▶ Clip 11</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Offense 3 - Use bigs in low post and on perimeter with different spacing looks; boomerang offense with constant movement + drive and kick</div><div class="concept-summary"><div class="scout-label">What they do</div><p>Flexible out of spread action and 4-out 1-in to find low post isos for their bigs</p></div><div class="scout-label">How they do it</div><ul><li>Never have more than one big filling the paint at once</li><li>Depending on personnel, work drifts on opposite wings and split action following post entries</li><li>Also use double big PnR to get downhill and find mismatches from rollers</li></ul><div class="recommendations"><div class="scout-label">How I’d defend it</div><ul><li>Trust matchups in the post and be physical to push catches out of the paint</li><li>Be aware of perimeter actions around the post and do not leave guards</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 17 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/1.mp4" target="_blank" rel="noopener">▶ Clip 1</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/2.mp4" target="_blank" rel="noopener">▶ Clip 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/3.mp4" target="_blank" rel="noopener">▶ Clip 3</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/4.mp4" target="_blank" rel="noopener">▶ Clip 4</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/5.mp4" target="_blank" rel="noopener">▶ Clip 5</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/6.mp4" target="_blank" rel="noopener">▶ Clip 6</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/7.mp4" target="_blank" rel="noopener">▶ Clip 7</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/8.mp4" target="_blank" rel="noopener">▶ Clip 8</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/9.mp4" target="_blank" rel="noopener">▶ Clip 9</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/10.mp4" target="_blank" rel="noopener">▶ Clip 10</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/11.mp4" target="_blank" rel="noopener">▶ Clip 11</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/12.mp4" target="_blank" rel="noopener">▶ Clip 12</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/13.mp4" target="_blank" rel="noopener">▶ Clip 13</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/14.mp4" target="_blank" rel="noopener">▶ Clip 14</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/15.mp4" target="_blank" rel="noopener">▶ Clip 15</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/16.mp4" target="_blank" rel="noopener">▶ Clip 16</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_offense_3/video/17.mp4" target="_blank" rel="noopener">▶ Clip 17</a></div></div>
+</div>
+```
+
+:::
+
+
+# Defense
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Defense 1 - Deny + switch pindowns + away screens to force backdoor</div><div class="concept-summary"><div class="scout-label">What they do</div><p>Switch away screens and pindowns and top lock with screener’s defender</p></div><div class="scout-label">How they do it</div><ul><li>Maintain high positioning before screen is set and switch it off the cut</li><li>Keep second defender on cutter’s hip to trail if not in correct position</li></ul><div class="recommendations"><div class="scout-label">How I’d attack it</div><ul><li>Look for slips from screener; cut across trailer’s face</li><li>Attack mismatches gained from screens and spread the floor to gain advantage</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 14 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/1.mp4" target="_blank" rel="noopener">▶ Clip 1</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/2.mp4" target="_blank" rel="noopener">▶ Clip 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/3.mp4" target="_blank" rel="noopener">▶ Clip 3</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/4.mp4" target="_blank" rel="noopener">▶ Clip 4</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/5.mp4" target="_blank" rel="noopener">▶ Clip 5</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/6.mp4" target="_blank" rel="noopener">▶ Clip 6</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/7.mp4" target="_blank" rel="noopener">▶ Clip 7</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/8.mp4" target="_blank" rel="noopener">▶ Clip 8</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/9.mp4" target="_blank" rel="noopener">▶ Clip 9</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/10.mp4" target="_blank" rel="noopener">▶ Clip 10</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/11.mp4" target="_blank" rel="noopener">▶ Clip 11</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/12.mp4" target="_blank" rel="noopener">▶ Clip 12</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/13.mp4" target="_blank" rel="noopener">▶ Clip 13</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_1/video/14.mp4" target="_blank" rel="noopener">▶ Clip 14</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Defense 2 - Ball pressure 94 feet and mix over-drop, switching, and show + recover against ball screens</div><div class="concept-summary"><div class="scout-label">What they do</div><p>Shadow primary ballhandler in backcourt and mix coverages against ball screens</p></div><div class="scout-label">How they do it</div><ul><li>Usually in over-drop with big defending screener and fight over screens to force ballhandler into the paint</li><li>Switch ball screens with same positional size (bigs and guards)</li></ul><div class="recommendations"><div class="scout-label">How I’d attack it</div><ul><li>Find soft spots off ball screens and pop with Bre and Cat to beat drop coverage</li><li>Get up the floor fast off makes and misses to scramble the defense</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 15 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/1.mp4" target="_blank" rel="noopener">▶ Clip 1</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/2.mp4" target="_blank" rel="noopener">▶ Clip 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/3.mp4" target="_blank" rel="noopener">▶ Clip 3</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/4.mp4" target="_blank" rel="noopener">▶ Clip 4</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/5.mp4" target="_blank" rel="noopener">▶ Clip 5</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/6.mp4" target="_blank" rel="noopener">▶ Clip 6</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/7.mp4" target="_blank" rel="noopener">▶ Clip 7</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/8.mp4" target="_blank" rel="noopener">▶ Clip 8</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/9.mp4" target="_blank" rel="noopener">▶ Clip 9</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/10.mp4" target="_blank" rel="noopener">▶ Clip 10</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/11.mp4" target="_blank" rel="noopener">▶ Clip 11</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/12.mp4" target="_blank" rel="noopener">▶ Clip 12</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/13.mp4" target="_blank" rel="noopener">▶ Clip 13</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/14.mp4" target="_blank" rel="noopener">▶ Clip 14</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_2/video/15.mp4" target="_blank" rel="noopener">▶ Clip 15</a></div></div>
+</div>
+```
+
+:::
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Defense 3 - Trail staggers with drop coverage off tight curls + peel switches</div><div class="concept-summary"><div class="scout-label">What they do</div><p>Play drop coverage when cutters curl staggers and switch when necessary</p></div><div class="scout-label">How they do it</div><ul><li>Trail tightly off staggers to force curls into the paint</li><li>Play the big low off the second screen and to prevent easy looks at the rim</li><li>Peel switch when guard doesn’t recover in front of man</li></ul><div class="recommendations"><div class="scout-label">How I’d attack it</div><ul><li>Twirl staggers to take big out of the play and find advantages from curls at a different angle</li><li>Have second screener seal the curl, send guard through to find secondary advantage off perimeter catch</li></ul></div><div class="film"><div class="scout-label">Clip evidence · 5 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_3/video/1.mp4" target="_blank" rel="noopener">▶ Clip 1</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_3/video/2.mp4" target="_blank" rel="noopener">▶ Clip 2</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_3/video/3.mp4" target="_blank" rel="noopener">▶ Clip 3</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_3/video/4.mp4" target="_blank" rel="noopener">▶ Clip 4</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_defense_3/video/5.mp4" target="_blank" rel="noopener">▶ Clip 5</a></div></div>
+</div>
+```
+
+:::
+
+
+# Actions / ATOs
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Actions / ATOs</div><div class="film"><div class="scout-label">Clip evidence · 19 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/77_get_flip.mp4" target="_blank" rel="noopener">▶ 77 Get Flip</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/77_get_veer.mp4" target="_blank" rel="noopener">▶ 77 Get Veer</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/delay_zoom_keep.mp4" target="_blank" rel="noopener">▶ Delay Zoom Keep</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/double_pin_cross.mp4" target="_blank" rel="noopener">▶ Double Pin Cross</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/double_pin_punch.mp4" target="_blank" rel="noopener">▶ Double Pin Punch</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/double_stack_shuffle.mp4" target="_blank" rel="noopener">▶ Double Stack Shuffle</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/elbow_get.mp4" target="_blank" rel="noopener">▶ Elbow Get</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/horns_chin.mp4" target="_blank" rel="noopener">▶ Horns Chin</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/horns_clear.mp4" target="_blank" rel="noopener">▶ Horns Clear</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/iverson_shuffle_high_low.mp4" target="_blank" rel="noopener">▶ Iverson Shuffle High Low</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/iverson_top_pnr_gut_dho_wiper.mp4" target="_blank" rel="noopener">▶ Iverson Top PnR Gut DHO Wiper</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/iverson_wrap_high_low.mp4" target="_blank" rel="noopener">▶ Iverson Wrap High Low</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/miami_loop.mp4" target="_blank" rel="noopener">▶ Miami Loop</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/pistol_keep.mp4" target="_blank" rel="noopener">▶ Pistol Keep</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/point_away_cross.mp4" target="_blank" rel="noopener">▶ Point Away Cross</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/shallow_horns_twist.mp4" target="_blank" rel="noopener">▶ Shallow Horns Twist</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/shallow_runner_high_low.mp4" target="_blank" rel="noopener">▶ Shallow Runner High Low</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/top_pnr_wide_zoom.mp4" target="_blank" rel="noopener">▶ Top PnR Wide Zoom</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_atos/video/weave_shallow.mp4" target="_blank" rel="noopener">▶ Weave Shallow</a></div></div>
+</div>
+```
+
+:::
+
+
+# Special Situations
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Special Situations</div><div class="film"><div class="scout-label">Clip evidence · 8 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/get_stagger_pin.mp4" target="_blank" rel="noopener">▶ Get Stagger Pin</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/get_stagger_twirl.mp4" target="_blank" rel="noopener">▶ Get Stagger Twirl</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/gut_dho_flip.mp4" target="_blank" rel="noopener">▶ Gut DHO Flip</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/loop_twirl.mp4" target="_blank" rel="noopener">▶ Loop Twirl</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/middle_rip.mp4" target="_blank" rel="noopener">▶ Middle Rip</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/ucla_wide_pin.mp4" target="_blank" rel="noopener">▶ UCLA Wide Pin</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/zipper_keep_zoom_flip.mp4" target="_blank" rel="noopener">▶ Zipper Keep Zoom Flip</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_special_situations/video/zipper_weave_flip.mp4" target="_blank" rel="noopener">▶ Zipper Weave Flip</a></div></div>
+</div>
+```
+
+:::
+
+
+# Late Game
+
+
+## Row {.flow}
+
+::: {.card fill="false"}
+
+```{=html}
+<div class="scout-panel">
+<div class="concept-title">Late Game</div><div class="film"><div class="scout-label">Clip evidence · 3 clips</div><div class="clip-grid"><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_late_game/video/drive_and_kick.mp4" target="_blank" rel="noopener">▶ Drive And Kick</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_late_game/video/horns_chin.mp4" target="_blank" rel="noopener">▶ Horns Chin</a><a class="clip-button" href="clips/Kentucky%20Scouting%20Report%20Clips/kentucky_late_game/video/strack_low_post_iso.mp4" target="_blank" rel="noopener">▶ Strack Low Post Iso</a></div></div>
+</div>
+```
+
+:::
