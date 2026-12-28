@@ -15,6 +15,7 @@ date,team,opponent,game_type,watched,notes_complete,scout_complete,data_added,no
 2026-11-08,Old Dominion,Tennessee State,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/old_dominion/film_notes/2026-11-08_vs_tennessee_state.md
 2026-11-08,James Madison,Virginia Tech,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/james_madison/film_notes/2026-11-08_vs_virginia_tech.md
 2026-11-08,SMU,East Texas A&M,Regular Season,Yes,Yes,No,No,scouting/teams/smu/film_notes/2026-11-08_vs_east_texas_a.md
+2026-11-08,Kentucky,NC State,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/kentucky/film_notes/2026-11-08_vs_nc_state.md
 2026-11-11,James Madison,Navy,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/james_madison/film_notes/2026-11-11_vs_navy.md
 2026-11-11,Mississippi State,Troy,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/mississippi_state/film_notes/2026-11-11_vs_troy.md
 2026-11-12,Old Dominion,Richmond,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/old_dominion/film_notes/2026-11-12_vs_richmond.md
@@ -33,5 +34,17 @@ date,team,opponent,game_type,watched,notes_complete,scout_complete,data_added,no
 2026-11-25,SMU,Memphis,Regular Season,Yes,Yes,No,No,scouting/teams/smu/film_notes/2026-11-25_vs_memphis.md
 2026-11-27,Mississippi State,Indiana,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/mississippi_state_film_notes/2026-11-27_vs_indiana.md
 2026-11-28,Mississippi State,TCU,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/mississippi_state/film_notes/2026-11-28_vs_tcu.md
+2026-11-28,Kentucky,South Dakota State,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/kentucky/film_notes/2026-11-28_vs_south_dakota_state.md
 2026-11-29,Virginia,SMU,Regular Season,Yes,Yes,N/A,No,N/A
+2026-11-30,Navy,Old Dominion,Regular Season,Yes,No,No,No,N/A
 2026-12-03,Virginia,Mississippi State,Regular Season,Yes,Yes,N/A,No,N/A
+2026-12-03,Virginia,Clemson,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/kentucky/film_notes/2026-12-03_vs_clemson.md
+2026-12-06,Virginia,Boston College,Regular Season,Yes,Yes,N/A,No,N/A
+2026-12-09,Virginia,American,Regular Season,Yes,Yes,N/A,No,N/A
+2026-12-09,Kentucky,Louisville,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/kentucky/film_notes/2026-12-09_vs_louisville.md
+2026-12-13,Virginia,Navy,Regular Season,Yes,Yes,N/A,No,N/A
+2026-12-13,Kentucky,Le Moyne,Regular Season,Yes,Yes,Yes,Yes,scouting/teams/kentucky/film_notes/2026-12-13_vs_le_moyne.md
+2026-12-17,Florida State,NC State,Regular Season,Yes,No,No,No,N/A
+2026-12-19,Duke,Texas,Regular Season,Yes,No,No,No,N/A
+2026-12-20,Virginia,Kentucky,Regular Season,Yes,Yes,N/A,No,N/A
+2026-12-22,Virginia,Stony Brook,Regular Season,Yes,Yes,N/A,No,N/A
