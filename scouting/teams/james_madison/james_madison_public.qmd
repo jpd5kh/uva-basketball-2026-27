@@ -9,6 +9,8 @@ format:
     embed-resources: true
 ---
 
+<!-- PUBLIC PORTFOLIO COPY — player-statistics sections removed -->
+
 <style>
 :root {
   --jmu-purple: #450084;
@@ -203,12 +205,6 @@ body {
   padding: .75rem 1rem;
 }
 
-.numbers-box {
-  background: #fafafa;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: .65rem .9rem;
-}
 
 .clip-grid {
   display: flex;
@@ -400,16 +396,6 @@ James Madison plays with pace and flow out of 4-out 1-in spacing, using perimete
 </div>
 </div>
 
-#### Numbers
-
-<div class="numbers-box">
-
-- 14/20 from within 4 feet of the rim, 1.4 PPS
-- 0.857 PPP of 7 post-ups this season
-- 1.500 PPP in transition (rim runs)
-
-</div>
-
 #### Clip Evidence
 
 ::: {.clip-grid}
@@ -458,15 +444,6 @@ James Madison plays with pace and flow out of 4-out 1-in spacing, using perimete
 - Be cautious in weakside gap when she’s positioned in the corner, don’t closeout too hard and make sure she isn’t able to touch the paint off the catch
 
 </div>
-</div>
-
-#### Numbers
-
-<div class="numbers-box">
-
-- 5/9 this season on spot-ups 3s, 7/21 total on 3s this season
-- 1.133 PPP on spot-ups
-
 </div>
 
 #### Clip Evidence
@@ -518,16 +495,6 @@ James Madison plays with pace and flow out of 4-out 1-in spacing, using perimete
 - Force her to the sideline against drag screens and pick up early to not let her get comfortable
 
 </div>
-</div>
-
-#### Numbers
-
-<div class="numbers-box">
-
-- 0.769 PPP on 26 possessions as PnR ballhandler
-- 4/15 outside the paint, 4/7 at the rim as PnR ballhandler
-- 1/6 in the paint on drives going left with no shots in the paint on drives going right
-
 </div>
 
 #### Clip Evidence
@@ -582,17 +549,6 @@ James Madison plays with pace and flow out of 4-out 1-in spacing, using perimete
 </div>
 </div>
 
-#### Numbers
-
-<div class="numbers-box">
-
-- 1.051 PPP on 39 possessions as PnR ballhandler
-- 1.8 PPS, 6/10 as PnR ballhandler from 3 (5/6 from top of the key)
-- 37% 3PT shooter this season
-- 18.6% TO% on possessions derived from PnR
-
-</div>
-
 #### Clip Evidence
 
 ::: {.clip-grid}
@@ -642,15 +598,6 @@ James Madison plays with pace and flow out of 4-out 1-in spacing, using perimete
 - Pressure post catches and be physical to push her jumpers further from basket
 
 </div>
-</div>
-
-#### Numbers
-
-<div class="numbers-box">
-
-- 10 possessions, 10 3s as PnR roller this season (3/10 total, 3/6 from left wing)
-- 0.9 PPP off post-ups
-
 </div>
 
 #### Clip Evidence
@@ -703,16 +650,6 @@ James Madison plays with pace and flow out of 4-out 1-in spacing, using perimete
 </div>
 </div>
 
-#### Numbers
-
-<div class="numbers-box">
-
-- 1.125 PPP as PnR roll man, 1.000 PPP out of post-ups
-- Only taken 2 3s this season (0/2)
-- Shooting 68% within 4 feet of the rim
-
-</div>
-
 #### Clip Evidence
 
 ::: {.clip-grid}
@@ -760,16 +697,6 @@ James Madison plays with pace and flow out of 4-out 1-in spacing, using perimete
 - Keep big closer to the level to force her to attack + finish around size
 
 </div>
-</div>
-
-#### Numbers
-
-<div class="numbers-box">
-
-- 0.500 PPP as PnR ballhandler
-- 1/10 off spot-up 3s
-- 3/9 on mid-range jumpers, shooting 42% at the rim
-
 </div>
 
 #### Clip Evidence

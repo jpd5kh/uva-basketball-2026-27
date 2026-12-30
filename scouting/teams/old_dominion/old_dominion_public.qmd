@@ -9,6 +9,8 @@ format:
     embed-resources: true
 ---
 
+<!-- PUBLIC PORTFOLIO COPY — player-statistics sections removed -->
+
 <style>
 :root {
   --odu-navy: #0b1f3a;
@@ -276,12 +278,6 @@ Old Dominion plays through an inside-out identity built around Riley Stack’s h
 
 :::
 
-#### Numbers
-
-- Only 3 spot-up 3s taken this season
-- 12 drives right vs. 1 drive left (0.833 PPP on right drives)
-- 42% on dribble jumpers (43% TS%)
-
 #### Clip Evidence
 
 ::: {.clip-grid}
@@ -325,13 +321,6 @@ Old Dominion plays through an inside-out identity built around Riley Stack’s h
 
 :::
 
-#### Numbers
-
-- 13 post-ups with 0.923 PPP
-- 7/9 drives to her left with 1.714 PPP
-- 36/44 FGA within 4 feet of the rim
-- Defensively, 1.727 PPP in pick and roll with Stack on the floor
-
 #### Clip Evidence
 
 ::: {.clip-grid}
@@ -373,12 +362,6 @@ Old Dominion plays through an inside-out identity built around Riley Stack’s h
 
 :::
 
-#### Numbers
-
-- 1.059 PPP off spot-up play type
-- 37% 3-point shooter this season (4/11)
-- 0.419 PPP as P&R ball handler on 31 possessions
-
 #### Clip Evidence
 
 ::: {.clip-grid}
@@ -419,10 +402,7 @@ Old Dominion plays through an inside-out identity built around Riley Stack’s h
 
 :::
 
-#### Numbers
-
-- 1/6 on spot-up 3s this season
-- Only 11/27 in the paint (41%) - out of control, forces some shots
+**Additional observation:** Can get out of control and force some shots.
 
 #### Clip Evidence
 
@@ -466,12 +446,6 @@ Old Dominion plays through an inside-out identity built around Riley Stack’s h
 
 :::
 
-#### Numbers
-
-- 0.5 PPP as PnR ballhandler as 10 possessions
-- 5/18 within 4 feet of rim
-- 4/10 from 3 through 5 games
-
 #### Clip Evidence
 
 ::: {.clip-grid}
@@ -512,9 +486,7 @@ Old Dominion plays through an inside-out identity built around Riley Stack’s h
 
 :::
 
-#### Numbers
-
-- 3/13 from 3 but none of them low shot quality (only 40 possessions so far this season)
+**Additional observation:** Her three-point attempts have not been low-quality looks.
 
 #### Clip Evidence
 
